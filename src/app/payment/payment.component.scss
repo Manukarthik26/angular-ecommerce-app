@@ -1,0 +1,267 @@
+.payment-container {
+    max-width: 520px;
+    margin: 60px auto;
+    padding: 35px 30px;
+    background: linear-gradient(135deg, #ffffff, #f8f9fb);
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    font-family: 'Poppins', sans-serif;
+    animation: fadeIn 0.8s ease;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .steps {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    font-size: 15px;
+    color: #999;
+  }
+  
+  .step {
+    flex: 1;
+    text-align: center;
+    padding: 12px 0;
+    border-bottom: 4px solid #e0e0e0;
+    position: relative;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+  }
+  
+  .step.completed {
+    color: #4caf50;
+    border-color: #4caf50;
+  }
+  
+  .step.current {
+    color: #2196f3;
+    font-weight: 600;
+    border-color: #2196f3;
+  }
+  
+  .alert-message {
+    background: #ffeaea;
+    padding: 14px 18px;
+    border-left: 6px solid #e53935;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 25px;
+    color: #c62828;
+    animation: slideIn 0.5s ease;
+  }
+  
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateX(-25px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  
+  .offer-box {
+    background: #e0f7f1;
+    border-left: 6px solid #43a047;
+    padding: 14px 18px;
+    border-radius: 8px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: #2e7d32;
+    box-shadow: inset 0 0 6px rgba(67, 160, 71, 0.1);
+  }
+  
+  .view-offers {
+    color: #1565c0;
+    font-size: 14px;
+    text-decoration: underline;
+    margin-top: 8px;
+    display: inline-block;
+  
+    &:hover {
+      color: #0d47a1;
+      text-decoration: none;
+    }
+  }
+  
+  .payment-options h4 {
+    font-size: 17px;
+    color: #333;
+    margin: 28px 0 12px;
+    font-weight: 600;
+  }
+  
+  .payment-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border: 2px solid transparent;
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    transition: all 0.3s ease;
+  
+    &:hover {
+      background-color: #f5faff;
+      border-color: #42a5f5;
+      transform: translateY(-3px);
+    }
+  
+    input {
+      margin-right: 12px;
+    }
+  
+    img {
+      height: 28px;
+    }
+  }
+  
+  .new-label {
+    background: #d32f2f;
+    color: white;
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 5px;
+    margin-left: 8px;
+    animation: pulse 1.4s infinite ease-in-out;
+  }
+  
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.85; }
+  }
+  
+  .payment-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 32px;
+    font-weight: 600;
+    font-size: 18px;
+  }
+  
+  .amount {
+    color: #1a1a1a;
+  
+    a {
+      display: block;
+      font-size: 13px;
+      font-weight: 400;
+      color: #1976d2;
+      text-decoration: none;
+      margin-top: 4px;
+  
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  
+  .btn-continue {
+    background: linear-gradient(135deg, #8970d1, #ffd600);
+    color: #fff;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 5px 20px rgba(255, 87, 34, 0.3);
+    transition: background 0.4s ease, transform 0.2s;
+  
+    &:hover {
+      background: linear-gradient(135deg, #ffd600, #8970d1);
+      transform: scale(1.05);
+    }
+  }
+  
+
+  // details hai
+  .payment-form {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .payment-form h3 {
+    text-align: center;
+    color: #2d6a4f;
+    font-size: 24px;
+    margin-bottom: 25px;
+    font-weight: 600;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    display: block;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 6px;
+  }
+  
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+  }
+  
+  .form-group input:focus,
+  .form-group textarea:focus {
+    border-color: #2d6a4f;
+    outline: none;
+  }
+  
+  textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  .btn-payment {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #8970d1, #ffd600);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn-payment:hover {
+    background: linear-gradient(135deg, #ffd600, #8970d1);
+    transform: scale(1.05);
+
+  }
+  
+  .payment-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 20px;
+    margin-top: 40px;
+  }
+  
+
+  .payment-container,
+  .payment-form {
+    flex: 1 1 500px;
+    max-width: 500px;
+  }
+  

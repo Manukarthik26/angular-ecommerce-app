@@ -1,0 +1,165 @@
+.background-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+    
+
+.login-modal {
+    display: flex;
+    max-width: 750px;
+    margin: 100px auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff;
+    position: relative;
+  
+    .left-panel {
+      width: 40%;
+      background-color: #8970d1;
+      color: white;
+      padding: 40px 25px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+  
+      h2 {
+        font-size: 26px;
+        margin-bottom: 15px;
+        font-weight: 600;
+      }
+  
+      p {
+        font-size: 15px;
+        line-height: 1.6;
+      }
+  
+      img {
+        margin-top: 40px;
+        width: 100%;
+        max-height: 150px;
+        object-fit: contain;
+      }
+    }
+  
+    .right-panel {
+      width: 60%;
+      padding: 40px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+  
+      // Animated background icons
+      &::before, &::after {
+        content: '';
+        position: absolute;
+        background-repeat: no-repeat;
+        background-size: 40px 40px;
+        opacity: 0.50;
+        animation: floatIcons 15s linear infinite;
+        
+      }
+  
+      &::before {
+        top: -60px;
+        left: -40px;
+        width: 400px;
+        height: 400px;
+        background-image: url('https://cdn-icons-png.flaticon.com/512/891/891462.png'), 
+                          url('https://cdn-icons-png.flaticon.com/512/1170/1170576.png'),
+                          url('https://cdn-icons-png.flaticon.com/512/1170/1170678.png');
+        background-position: 0 0, 100px 120px, 200px 60px;
+        
+
+      }
+  
+      &::after {
+        bottom: -80px;
+        right: -50px;
+        width: 400px;
+        height: 400px;
+        background-image: url('https://cdn-icons-png.flaticon.com/512/891/891462.png'),
+                          url('https://cdn-icons-png.flaticon.com/512/891/891432.png'),
+                          url('https://cdn-icons-png.flaticon.com/512/891/891480.png');
+        background-position: 0 0, 80px 150px, 160px 40px;
+        filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1)) blur(0.5px) saturate(1.2);
+
+      }
+  
+      @keyframes floatIcons {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+        100% { transform: translateY(0); }
+      }
+  
+      input[type="text"],
+      input[type="password"] {
+        width: 100%;
+        padding: 12px 14px;
+        margin-bottom: 25px;
+        font-size: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        transition: 0.3s ease;
+        position: relative;
+        z-index: 2;
+  
+        &:focus {
+          outline: none;
+          border-color: #2874f0;
+          box-shadow: 0 0 4px rgba(40, 116, 240, 0.3);
+        }
+      }
+  
+      .btn {
+        background-color: #8970d1;
+        border: none;
+        color: white;
+        padding: 12px;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: background 0.3s ease;
+        z-index: 2;
+        position: relative;
+  
+        &:hover {
+          background-color: #ffd600;
+          color: black;
+        }
+      }
+  
+      .link-text {
+        font-size: 13px;
+        margin-top: 20px;
+        color: #2874f0;
+        cursor: pointer;
+        text-align: center;
+        z-index: 2;
+        position: relative;
+  
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+
+   
+
+  }
+  

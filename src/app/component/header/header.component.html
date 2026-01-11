@@ -1,0 +1,103 @@
+   <header>
+    <div class="navbar navbar-dark shadow-sm">
+      <!-- Brand -->
+      <div class="navbar-brand d-flex align-items-center">
+        <i class="fas fa-shipping-fast logo-icon"></i>
+        <strong class="brand-name">Housekart</strong>
+      </div>
+  
+      <!-- Search_bar -->
+      <div class="search-container">
+        <input
+          type="text"
+          class="form-control"
+          [(ngModel)]="searchTerm"
+          (keyup)="search($event)"
+          placeholder="Search products"
+        />
+        <button class="search-btn">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+  
+      <!-- Right Section -->
+      <div class="navbar-icons">
+        <!-- Login / Logout Buttons -->
+        <button
+          class="btn-icon"
+          *ngIf="!isLoggedIn"
+          (click)="openLoginModal()"
+          title="Login"
+        >
+          <i class="fas fa-user"></i>
+        </button>
+
+        <!-- <button (click)="logout()">Logout
+
+          <i class="fas fa-sign-out-alt"></i>
+        </button> -->
+  
+        <!-- Cart Button -->
+        <button routerLink="cart" class="btn-icon cart-btn" title="Cart">
+          <i class="fas fa-cart-plus"></i>
+          <span class="badge">{{ totalItem }}</span>
+        </button>
+
+        <button (click)="logout()">Logout
+
+          <i class="fas fa-sign-out-alt"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  
+  <!-- Login Modal -->
+  <div
+    class="modal fade"
+    id="loginModal"
+    tabindex="-1"
+    aria-labelledby="loginModalLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">Login</h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="modal-body">
+          <form (submit)="loginUser()">
+            <div class="mb-3">
+              <label for="username" class="form-label">Username</label>
+              <input
+                type="text"
+                id="username"
+                class="form-control"
+                [(ngModel)]="username"
+                name="username"
+                required
+              />
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">Password</label>
+              <input
+                type="password"
+                id="password"
+                class="form-control"
+                [(ngModel)]="password"
+                name="password"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  

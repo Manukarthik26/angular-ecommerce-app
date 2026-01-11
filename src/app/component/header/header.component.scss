@@ -1,0 +1,215 @@
+
+
+/* 🌟 Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: #8970d1; 
+    backdrop-filter: blur(10px); /* Glass_eff */
+    border-bottom: 3px solid #8970d1;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+// Button wrapper styles (optional, if needed)
+// Add this to the container of the buttons if desired
+.button-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  // Shared button styles
+  button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #8970d1, #ffd600);
+    color: #fdfcfc;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  
+    i {
+      font-size: 18px;
+    }
+  
+    &:hover {
+      background: linear-gradient(135deg, #ffd600, #8970d1);
+    //   color: rgb(32, 32, 32); 
+  
+      i {
+        color: white;
+      }
+    }
+  
+    &.btn-icon {
+      
+      padding: 10px 14px;
+      border-radius: 10%;
+      font-size: 18px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+      background: linear-gradient(135deg, #8970d1, #ffd600);
+      color: rgb(253, 252, 252);
+  
+      &:hover {
+        background: linear-gradient(135deg, #ffd600, #8970d1);
+        // color: #fff;
+    }
+  
+      i {
+        margin: 0;
+      }
+    }
+  }
+  
+  // Responsive tweaks (optional)
+  @media screen and (max-width: 600px) {
+    button {
+      font-size: 14px;
+      padding: 6px 12px;
+  
+      i {
+        font-size: 16px;
+      }
+    }
+  }
+  
+
+
+/* 🌟 Logo */
+.logo-icon {
+    font-size: 40px;
+    color: #ffd600;
+    margin-right: 10px;
+}
+
+.brand-name {
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+}
+
+/* 🌟 Search Container */
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 450px;
+    max-width: 100%;
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-btn {
+    background: linear-gradient(135deg, #8970d1, #ffd600);
+    border: none;
+    padding: 12px 15px;
+    font-size: 18px;
+    color: rgb(252, 250, 250);
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid #fff;
+    border-radius: 35px;
+}
+
+.search-btn:hover {
+    background: linear-gradient(135deg, #ffd600, #8970d1);
+}
+
+/* 🌟 Right Icons Section */
+.navbar-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Icon Buttons */
+.btn-icon {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-icon:hover {
+    color: #ffd700;
+}
+
+/* 🌟 Cart Button */
+.cart-btn {
+    position: relative;
+}
+
+/* Cart Badge */
+.badge {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    font-size: 12px;
+    padding: 5px 8px;
+    border-radius: 50%;
+    background: #dc3545;
+    color: white;
+}
+
+/* 🌟 Login Modal Styling */
+.modal-content {
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+    background: #007bff;
+    color: white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.btn-close {
+    background: white;
+    color: black;
+}
+
+/* 🌟 Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    .search-container {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .navbar-icons {
+        margin-top: 10px;
+    }
+}

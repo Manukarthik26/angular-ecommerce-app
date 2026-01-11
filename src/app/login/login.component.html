@@ -1,0 +1,25 @@
+<div 
+  class="background-container" 
+
+  
+  [ngStyle]="{
+    'background-image': 'url(https://img.freepik.com/free-psd/3d-rendering-ecommerce-background_23-2151386708.jpg?t=st=1744016129~exp=1744019729~hmac=951c6452c6090904f8e7e47de151794a81a40674b59065f7c27f349f8117e0c8&w=1380)'
+  }">
+
+   <div class="login-modal">
+    <div class="left-panel">
+      <h2>Login</h2>
+      <p>Get access to your Orders, Wishlist and Recommendations</p>
+      <img src="https://www.shutterstock.com/image-vector/online-shopping-on-application-website-600nw-2164419727.jpg" alt="Login illustration" />
+    </div>
+  
+    <div class="right-panel">
+      <input type="text" [(ngModel)]="username" placeholder="Enter Email/Mobile number" />
+      <input type="password" [(ngModel)]="password" placeholder="Enter Password" />
+      <button (click)="login()" class="btn">Login</button>
+      
+  
+      <div class="link-text">New to this site? Create an account</div>
+    </div>
+  </div>
+</div>

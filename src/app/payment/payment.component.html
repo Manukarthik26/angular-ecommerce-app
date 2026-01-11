@@ -1,0 +1,90 @@
+<div class="payment-wrapper">
+  <div class="payment-container">
+    <h2>🧾 Online UPI Payments</h2>
+  
+    <!-- Stepbar -->
+    <div class="steps">
+     
+      <span class="step current">Payment</span>
+    </div>
+  
+    <!-- AlertMsg -->
+    <div class="alert-message">
+      Transaction amount exceeds the risk limits defined by the bank for this card
+    </div>
+  
+    <!-- Offer -->
+    <div class="offer-box">
+      <p>💳 Flat ₹750 off on Transactions with ICICI Credit Card and Debit card (EMI) <a href="#">T&C</a></p>
+      <a href="#" class="view-offers">View All Offers</a>
+    </div>
+  
+    <!-- Payment -->
+    <div class="payment-options">
+      <h4>All other options</h4>
+      <label class="payment-option">
+        <input type="radio" name="payment" checked>
+        <span>UPI</span>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXEKocPBBG-J2PMVfbjC085CqkLiWpQHtQTA&s" alt="PhonePe">
+      </label>
+  
+      <label class="payment-option">
+        <input type="radio" name="payment">
+        <span>Wallets <span class="new-label">NEW</span></span>
+        <img src="https://raw.githubusercontent.com/hdpngworld/HPW/main/uploads/650d41381232a-l.png" alt="Paytm">
+      </label>
+  
+      <label class="payment-option">
+        <input type="radio" name="payment">
+        <span>Credit / Debit / ATM Card</span>
+      </label>
+  
+      <label class="payment-option">
+        <input type="radio" name="payment">
+        <span>Net Banking</span>
+      </label>
+    </div>
+  
+    <!-- Total&Continue -->
+    <div class="payment-footer">
+      <div class="amount">₹{{ total }} <a href="#">View Price Details</a></div>
+     
+      <button class="btn-continue" (click)="proceedToPayment()">CONTINUE</button>
+
+          </div>
+  </div>
+
+
+
+
+  <div class="payment-form">
+    <h3>Customer Information</h3>
+  
+    <!-- <form #customerForm="ngForm"> -->
+      <form #customerForm="ngForm" (ngSubmit)="submitForm(customerForm)">
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" name="name" [(ngModel)]="customer.name" required>
+      </div>
+  
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" name="email" [(ngModel)]="customer.email" required>
+      </div>
+  
+      <div class="form-group">
+        <label>Phone</label>
+        <input type="text" name="phone" [(ngModel)]="customer.phone" required>
+      </div>
+  
+      <div class="form-group">
+        <label>Address</label>
+        <textarea name="address" [(ngModel)]="customer.address" required></textarea>
+      </div>
+  
+      <button type="submit" class="btn-payment">Submit</button>
+    </form>
+  </div>
+</div>
+
+  

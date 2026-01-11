@@ -1,0 +1,164 @@
+.card-top {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    word-wrap: break-word;
+    background: #fff;
+    background-clip: border-box;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: .25rem;
+}
+
+.item img {
+    width: 64px;
+}
+
+.item {
+    margin: 0px 15px;
+    text-align: center;
+}
+
+.item a:hover {
+    color: blue;
+}
+
+// .card {
+//     padding: 20px;
+//     margin: 50px;
+// }
+
+// .card img {
+//     width: 200px;
+//     height: 200px;
+//     margin-bottom: 15px;
+//     transition: 0.3s ease-in-out;
+// }
+
+// .card img:hover {
+//     transition: 0.3s ease-in-out;
+//     transform: scale(1.1);
+// }
+
+/* Main Container Styling */
+.class-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Row Layout - Centering Cards */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centering_cards */
+    gap: 20px; /* Adds spacing b/w cards */
+}
+
+/* Individual Product Cards */
+.card {
+    flex: 1 1 250px; /* Makes cards responsive */
+    max-width: 280px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Cd pic */
+.card img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease-in-out;
+}
+
+.card img:hover {
+    transform: scale(1.1);
+}
+
+/* Text_Stylee */
+.card h5, .card p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #444;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    max-width: 100%;
+}
+
+/* Price_Style */
+.card p strong {
+    font-size: 18px;
+    color: #007bff;
+}
+
+/* Quantity Selector */
+.quantity-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.quantity-container button {
+    background-color: transparent;
+    border: 1px solid #c1c1c1 !important;
+    color: #000;
+    border-radius: 9px;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 16px;
+    transition: background 0.3s ease-in-out, transform 0.2s;
+    border-radius: 20px;
+}
+
+.quantity-container button:hover {
+    background: linear-gradient(45deg, #0056b3, #003d80);
+    transform: scale(1.1);
+    border-radius: 20px;
+}
+
+/* Btns */
+.btn-primary {
+    // background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    background: linear-gradient(135deg, #ff4b2b, #ffd600);
+
+    border: none;
+    transition: all 0.3s ease-in-out;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+    border-radius: 8px;
+    color: white;
+    letter-spacing: 0.5px;
+    box-shadow: 0px 4px 12px rgba(255, 75, 43, 0.4);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, #ffd600, #8970d1);
+    box-shadow: 0px 6px 15px rgba(255, 75, 43, 0.6);
+    transform: translateY(-2px);
+}
+
+/* Rsp dsgn */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+        align-items: center;
+    }
+}

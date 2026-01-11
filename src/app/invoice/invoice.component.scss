@@ -1,0 +1,213 @@
+// // My_invoice_table
+// .invoice {
+//     max-width: 800px;
+//     margin: 40px auto;
+//     background: #fff;
+//     padding: 30px;
+//     border-radius: 12px;
+//     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+//     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+//   }
+  
+//   .invoice h3 {
+//     text-align: center;
+//     color: #2d6a4f;
+//     margin-bottom: 30px;
+//     font-size: 28px;
+//     font-weight: 600;
+//   }
+  
+//   .customer-info {
+//     margin-bottom: 25px;
+//     padding: 15px;
+//     background-color: #f1f1f1;
+//     border-left: 4px solid #2d6a4f;
+//     border-radius: 8px;
+//     font-size: 16px;
+//     line-height: 1.6;
+//   }
+  
+//   .invoice-table {
+//     width: 100%;
+//     border-collapse: collapse;
+//     margin-bottom: 20px;
+//   }
+  
+//   .invoice-table th,
+//   .invoice-table td {
+//     border: 1px solid #ccc;
+//     padding: 10px 12px;
+//     text-align: center;
+//     font-size: 15px;
+//   }
+  
+//   .invoice-table th {
+//     background-color: #2d6a4f;
+//     color: white;
+//     font-weight: 600;
+//   }
+  
+//   .invoice-table tr:nth-child(even) {
+//     background-color: #f9f9f9;
+//   }
+  
+//   .total {
+//     text-align: right;
+//     font-size: 18px;
+//     font-weight: bold;
+//     margin-top: 20px;
+//     color: #2d6a4f;
+//   }
+  
+//   .btn-download {
+//     display: block;
+//     margin: 30px auto 0;
+//     padding: 12px 24px;
+//     font-size: 16px;
+//     font-weight: 600;
+//     color: #fff;
+//     background-color: #2d6a4f;
+//     border: none;
+//     border-radius: 8px;
+//     cursor: pointer;
+//     transition: all 0.3s ease;
+//   }
+  
+//   .btn-download:hover {
+//     background-color: #40916c;
+//   }
+
+//   .btn-shop {
+//     background-color: #2ecc71;
+//     color: #fff;
+//     border: none;
+//     padding: 12px 24px;
+//     font-size: 16px;
+//     border-radius: 30px;
+//     cursor: pointer;
+//     transition: background-color 0.3s ease, transform 0.2s ease;
+
+//     &:hover {
+//       background-color: #27ae60;
+//       transform: translateY(-2px);
+//     }
+
+//     &:active {
+//       transform: scale(0.98);
+//     }
+//   }
+
+// My_invoice_table
+.invoice {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+  }
+  
+  .invoice h3 {
+    text-align: center;
+    color: #2d6a4f;
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: 600;
+  }
+  
+  .customer-info {
+    margin-bottom: 25px;
+    padding: 15px;
+    background-color: #f1f1f1;
+    border-left: 4px solid #2d6a4f;
+    border-radius: 8px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  
+  .invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+  
+  .invoice-table th,
+  .invoice-table td {
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    text-align: center;
+    font-size: 15px;
+  }
+  
+  .invoice-table th {
+    background-color: #2d6a4f;
+    color: white;
+    font-weight: 600;
+  }
+  
+  .invoice-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .total {
+    text-align: right;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #2d6a4f;
+  }
+  
+  /* New Button Wrapper */
+  .invoice-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap:20px;
+    
+  }
+  
+  .btn-download,
+  .btn-shop {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+  text-align: center;
+  }
+  
+  /* Download Invoice Button */
+  .btn-download {
+    border-radius: 30px;
+    background-color: #2d6a4f;
+    color: #fff;
+  }
+  
+  .btn-download:hover {
+    background-color: #ffd600;
+  }
+  
+  /* Continue Shopping Button */
+  .btn-shop {
+    background-color: #2ecc71;
+    color: #fff;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .btn-shop:hover {
+    background-color: #ffd600;
+    transform: translateY(-2px);
+  }
+  
+  .btn-shop:active {
+    transform: scale(0.98);
+  }
+  
+  

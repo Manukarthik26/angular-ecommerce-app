@@ -1,0 +1,37 @@
+<div class="invoice">
+    <h3>Invoice</h3>
+  
+    <div class="customer-info">
+      <p><strong>Name:</strong> {{ customer.name }}</p>
+      <p><strong>Email:</strong> {{ customer.email }}</p>
+      <p><strong>Phone:</strong> {{ customer.phone }}</p>
+      <p><strong>Address:</strong> {{ customer.address }}</p>
+    </div>
+  
+    <table class="invoice-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Qty</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let item of cartItems">
+          <td>{{ item.name }}</td>
+          <td>{{ item.quantity }}</td>
+          <td>₹{{ item.price }}</td>
+          
+        </tr>
+      </tbody>
+    </table>
+    <!-- Total -->
+  <div class="total">
+    <strong>Grand Total: ₹{{ total }}</strong>
+  </div>
+  <div class="invoice-actions">
+  <button routerLink="/products" class="btn-shop">Continue Shopping 🛍️</button>
+  <button class="btn-download" (click)="downloadInvoice()">Download Invoice 🧾</button>
+</div>
+  </div>
+  
